@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lilac">#C9B8FF</color>
+    <color name="lilac_light">#EFE8FF</color>
+    <color name="lilac_dark">#8F7AE0</color>
+    <color name="lilac_deep">#6B58B5</color>
+    <color name="soft_blue">#BFE0FF</color>
+    <color name="soft_blue_dark">#4F8FD6</color>
+    <color name="soft_pink">#FFCFE0</color>
+    <color name="pink_dark">#E0789F</color>
+    <color name="text_primary">#3A3159</color>
+    <color name="text_secondary">#7B7399</color>
+    <color name="hint">#A9A3C2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="status_bar">#EADFFF</color>
+</resources>

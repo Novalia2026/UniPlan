@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UniPlan" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/lilac_dark</item>
+        <item name="colorPrimaryVariant">@color/lilac_deep</item>
+        <item name="colorSecondary">@color/soft_pink</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+    </style>
+</resources>

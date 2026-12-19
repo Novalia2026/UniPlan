@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UniPlan</string>
+    <string name="tagline">Asisten Kuliah Mahasiswa PJJ</string>
+    <string name="slogan">Kuliah jadi lebih tertata</string>
+    <string name="memuat">Memuat...</string>
+</resources>
